@@ -2,8 +2,8 @@ Welcome to the docker wiki!
 
 We currently have to approaches for a docker image:
 
-* https://github.com/geoserver/docker/pull/1 (terrestris)
-* https://github.com/geoserver/docker/pull/2 (GeoSolutions)
+* https://github.com/geoserver/docker/pull/1
+* https://github.com/geoserver/docker/pull/2
 
 
 Comparison of the possibilities of the Dockerfile:
